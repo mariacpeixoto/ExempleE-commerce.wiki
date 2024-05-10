@@ -1,4 +1,4 @@
-# Bem-vindo à Wiki do projeto Amition!
+# Bem vindo(a) à Wiki do projeto Amition!
 
 Definimos a Amition como uma plataforma líder em comércio eletrônico, oferecendo uma ampla variedade de produtos e serviços para milhões de clientes em todo o mundo.
 
