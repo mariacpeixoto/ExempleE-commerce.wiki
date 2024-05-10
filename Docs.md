@@ -1,4 +1,4 @@
-# Documentação do Amition
+# Bem vindo(a) à Documentação do Amition!
 
 ## Instalação e Configuração
 Como a Amition é uma plataforma online, não há instalação necessária.
